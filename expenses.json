@@ -1,0 +1,40 @@
+{
+    "expenses": [
+        {
+            "id": 1,
+            "amount": 210.0,
+            "category": "Food",
+            "description": "Breakfast",
+            "date": "2026-11-23"
+        },
+        {
+            "id": 2,
+            "amount": 200.0,
+            "category": "Travel",
+            "description": "Bus",
+            "date": "2026-11-23"
+        },
+        {
+            "id": 3,
+            "amount": 1500.0,
+            "category": "Shopping",
+            "description": "Dress",
+            "date": "2026-11-23"
+        },
+        {
+            "id": 4,
+            "amount": 800.0,
+            "category": "Education",
+            "description": "Book",
+            "date": "2026-11-23"
+        },
+        {
+            "id": 5,
+            "amount": 420.0,
+            "category": "Food",
+            "description": "Lunch",
+            "date": "2026-11-23"
+        }
+    ],
+    "budget": 50000.0
+}
